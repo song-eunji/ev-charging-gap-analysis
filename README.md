@@ -4,6 +4,7 @@
 
 ### 4개 축 진단과 결핍지역 예측 모델
 
+![Date](https://img.shields.io/badge/기간-2026.08-6B7280?style=for-the-badge)
 ![Award](https://img.shields.io/badge/🏆_대상-2026_BigData_Summer_School-F5B800?style=for-the-badge)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
